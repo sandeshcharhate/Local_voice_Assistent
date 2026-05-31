@@ -1,0 +1,23 @@
+# ── Downloaded Speech Models ──
+vosk-model.zip
+vosk-model/
+vosk-model-small-en-us-0.15/
+
+# ── User Data & State ──
+memory.json
+
+# ── Python Standard ──
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ── Virtual Environments ──
+venv/
+.venv/
+env/
+.env
+
+# ── IDE / OS specific ──
+.vscode/
+.idea/
+.DS_Store
